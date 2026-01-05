@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safreen - تطبيق صفرين الذكي</title>
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --card: #161616;
+            --accent: #3498db;
+            --green: #2ecc71;
+            --text: #ffffff;
+            --text-dim: #b0b0b0;
+            --fb-color: #1877F2;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+        }
+
+        .app-icon {
+            width: 140px; height: 140px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 30px rgba(52, 152, 213, 0.4);
+            border: 2px solid var(--accent);
+        }
+
+        h1 { font-size: 3rem; margin: 0; color: var(--accent); }
+        .tagline { font-size: 1.3rem; color: var(--green); font-weight: bold; margin-bottom: 30px; }
+
+        .btn-download {
+            background-color: var(--green);
+            color: #000;
+            padding: 20px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.4rem;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-download:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(46, 204, 113, 0.5); }
+
+        section { margin-top: 60px; }
+        h2 { border-bottom: 2px solid var(--accent); display: inline-block; padding-bottom: 5px; margin-bottom: 25px; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card { background: var(--card); padding: 25px; border-radius: 20px; border: 1px solid #222; }
+
+        .ai-badge {
+            background: linear-gradient(90deg, #6c5ce7, #3498db);
+            color: white; padding: 10px 20px; border-radius: 10px;
+            display: inline-block; font-weight: bold; margin-top: 20px;
+        }
+
+        /* تنسيق قسم التواصل */
+        .contact-section {
+            text-align: center;
+            margin-top: 80px;
+            padding: 40px;
+            background: #111;
+            border-radius: 30px;
+            border: 1px dashed var(--accent);
+        }
+
+        .fb-btn {
+            background-color: var(--fb-color);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        .fb-btn:hover { background-color: #145dbf; transform: translateY(-3px); }
+
+        footer { text-align: center; padding: 40px; color: #444; border-top: 1px solid #222; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <img src="icon.png" alt="Safreen Icon" class="app-icon">
+        <h1>Safreen</h1>
+        <p class="tagline">وداعاً لخربطة الحساب بين الليرة القديمة والجديدة</p>
+        <a href="app-release.apk" class="btn-download" download>تحميل التطبيق (APK)</a>
+        <p style="color: #666; margin-top: 15px;">إصدار 1.0 - آمن وسريع</p>
+    </div>
+</header>
+
+<div class="container">
+    <section class="about">
+        <h2>عن التطبيق</h2>
+        <p>تطبيق <b>Safreen (صفرين)</b> هو أداة حسابية متطورة صُممت خصيصاً لمواكبة التغييرات النقدية في سوريا. الهدف الأساسي منه هو كسر حاجز الحيرة عند التعامل بالعملتين القديمة والجديدة في آن واحد، مما يضمن حق التاجر والزبون بدقة متناهية.</p>
+        
+        <div class="ai-badge">✨ تم تطويره بالكامل بواسطة الذكاء الاصطناعي</div>
+        <p style="font-style: italic; color: var(--text-dim); margin-top: 10px;">
+            هذا التطبيق هو ثمرة تعاون بين رؤية بشرية (وسام الدحل) وتقنيات الذكاء الاصطناعي المتطورة، لتقديم تجربة مستخدم سورية خالصة تبسط الحياة اليومية.
+        </p>
+    </section>
+
+    <section class="how-it-works">
+        <h2>آلية العمل بالتفصيل</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>1. الربط التلقائي (÷100)</h3>
+                <p>بمجرد كتابة ثمن المنتج بالليرة القديمة، يقوم التطبيق فوراً بحذف "الصفرين" وإظهار السعر بالجديد، والعكس صحيح، مما يسهل عملية التسعير الذهني.</p>
+            </div>
+            <div class="card">
+                <h3>2. معالجة المدفوعات المختلطة</h3>
+                <p>في السوق السورية، قد يدفع الزبون جزءاً من المبلغ بالعملة الجديدة والجزء الآخر بالقديمة. التطبيق يسمح لك بإدخال القيمتين معاً ويقوم بجمعهما وتحويلهما آلياً.</p>
+            </div>
+            <div class="card">
+                <h3>3. تصفير الحساب (الباقي)</h3>
+                <p>يحسب التطبيق "الفراطة" المتبقية للزبون ويظهرها بالعملتين فوق بعضهما بوضوح، لتعرف تماماً كم يجب أن ترد للزبون لتغلق العملية الحسابية بصفر.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h3>تواصل مع المطور</h3>
+        <p style="color: var(--text-dim);">لأي استفسار، اقتراح، أو دعم بخصوص تطبيق Safreen، يمكنك التواصل مع وسام الدحل مباشرة عبر فيسبوك:</p>
+        <a href="https://www.facebook.com/Wisam.Aldahal_" target="_blank" class="fb-btn">
+             صفحة وسام الدحل على فيسبوك
+        </a>
+    </section>
+</div>
+
+<footer>
+    صُمم وطُوّر بواسطة وسام الدحل & AI <br>
+    جميع الحقوق محفوظة 2026
+</footer>
+
+</body>
+</html>
